@@ -1,8 +1,10 @@
-# 🤖 Local AI Assistant Stack (GTX 970) — Lab Guide
+# 🤖 Local Linux Assistant Stack (GTX 970) — Lab Guide
 
 
 ## *Working!!!*
 ***This is a work in progress! Not all steps have been double-tested yet...***
+
+DOUBLE!
 
 
 ---
