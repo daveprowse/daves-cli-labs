@@ -49,7 +49,7 @@ ansible --version
 
 ## Quick Start 🎯
 
-**See [QUICKSTART.md](QUICKSTART.md) for detailed tutorial**
+**See [QUICKSTART.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/QUICKSTART.md) for detailed tutorial**
 
 ### 1. Configure
 
@@ -87,11 +87,11 @@ microk8s kubectl get nodes
 
 ## Documentation 📚
 
-- **[QUICKSTART.md](QUICKSTART.md)** - Step-by-step tutorial
-- **[DASHBOARD-ACCESS.md](DASHBOARD-ACCESS.md)** - Access Kubernetes dashboard  
-- **[STORAGE.md](STORAGE.md)** - Proxmox storage setup
-- **[FILES.md](FILES.md)** - Complete file reference
-- **[CHANGES.md](CHANGES.md)** - Version history
+- **[QUICKSTART.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/QUICKSTART.md)** - Step-by-step tutorial
+- **[DASHBOARD-ACCESS.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/DASHBOARD-ACCESS.md)** - Access Kubernetes dashboard  
+- **[STORAGE.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/STORAGE.md)** - Proxmox storage setup
+- **[FILES.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/FILES.md)** - Complete file reference
+- **[CHANGES.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/CHANGES.md)** - Version history
 
 ---
 
@@ -104,7 +104,7 @@ deploy.sh               # 🚀 Run this
 z-destroy.sh            # ⚠️  Destroys everything
 ```
 
-**See [FILES.md](FILES.md) for complete structure**
+**See [FILES.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/FILES.md) for complete structure**
 
 ---
 
@@ -122,7 +122,7 @@ z-destroy.sh            # ⚠️  Destroys everything
 
 ## Support 🤝
 
-1. Check **[QUICKSTART.md](QUICKSTART.md)**
+1. Check **[QUICKSTART.md](https://github.com/daveprowse/daves-cli-labs/blob/main/proxmox/proxmox-prometheus-k8s-terraform/QUICKSTART.md)**
 2. Run `./test-ansible-config.sh`
 3. Check `logs/` directory
 4. Open an issue
