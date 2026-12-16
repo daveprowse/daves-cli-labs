@@ -1,6 +1,6 @@
-# 🐧 Dave's Linux Labs
+# 🐧 Dave's CLI Labs
 
-Welcome to the official repository for **Dave's Linux Labs**. This repository contains the complete hands-on lab documents, guides, and companion shell scripts featured across the YouTube channel.
+Welcome to the official repository for **Dave's CLI Labs**. This repository contains the complete hands-on lab documents, guides, and companion shell scripts featured across the YouTube channel.
 
 New here? Consider starting with the following lab:
 
