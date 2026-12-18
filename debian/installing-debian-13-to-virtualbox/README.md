@@ -1,6 +1,6 @@
 # ⚙️ Installing Debian 13 into VirtualBox
 
-In this lab we install Debian 13 (trixie) into an Oracle VirtualBox virtual machine on a Windows 11 host using the automated (unattended) installer.
+In this lab we install Debian 13 (trixie) into an Oracle VirtualBox virtual machine on a Windows 11 host using the automated (unattended) installer. YES!!
 
 This is a fast, easy, and free way to get a Linux virtual machine running so that you can learn and test Linux properly in a complete environment.
 
@@ -375,7 +375,7 @@ Remove-Item ~\Downloads\debian-13.*-amd64-netinst.iso
 Remove-Item ~\Downloads\VirtualBox-*-Win.exe
 ```
 
-### Restore Hyper-V features (only if you disabled them in Appendix C)
+### Restore Hyper-V features (only if you disabled them in Appendix D)
 
 1. Press **Win + R**, type `optionalfeatures`, press **Enter**.
 2. Select the features you cleared (**Hyper-V**, **Virtual Machine Platform**, **Windows Hypervisor Platform**).

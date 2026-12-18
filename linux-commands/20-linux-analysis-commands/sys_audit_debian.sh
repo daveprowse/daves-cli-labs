@@ -1,6 +1,7 @@
 #!/bin/bash
+# Title: Debian System Auditing Script
 # Copyright (c) 2026 Dave Prowse | MIT License
-# Companion script for Prowse Tech (Dave's Linux Labs)
+# Companion script for Dave's CLI Labs
 
 # Ensure the script is run with sudo if needed for certain commands
 if [ "$EUID" -ne 0 ]; then
