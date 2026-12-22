@@ -398,6 +398,20 @@ Remove-Item ~\Downloads\VirtualBox-*-Win.exe
 
 ---
 
+## Appendix D — Windows 11 and Hyper-V
+
+If Hyper-V, Virtual Machine Platform, or Windows Hypervisor Platform are enabled on the host, VirtualBox may run VMs in a slower mode. A green turtle icon in the lower-right corner of a running VM window indicates this.
+
+> ⚠️ **WARNING** ⚠️ WSL2 and some Windows security features depend on these components. Only disable them if you are certain you do not need them.
+
+To disable these features:
+
+1. Press **Win + R**, type `optionalfeatures`, press **Enter**.
+2. Clear **Hyper-V**, **Virtual Machine Platform**, and **Windows Hypervisor Platform**.
+3. Click **OK** and restart Windows.
+
+---
+
 ## Appendix E: Install Debian with the Scripts (Terminal)
 
 The scripts in this lab's folder do the whole install for you: download the latest Debian netinst ISO (and verify its checksum), create the VM, and run the unattended install. You just type a password and wait.
