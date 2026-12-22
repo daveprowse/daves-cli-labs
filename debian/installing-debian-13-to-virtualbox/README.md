@@ -1,18 +1,24 @@
-# ⚙️ Installing Debian 13 into VirtualBox
+# ⚙️ Installing Debian into VirtualBox
 
-In this lab we install Debian 13 (trixie) into an Oracle VirtualBox virtual machine on a Windows 11 host using the automated (unattended) installer. YES!!
+<!-- --8<-- [start:tested] -->
+> **Last tested:** December 2026 (Debian 13.8, VirtualBox 7.2.22, Windows 11).
+<!-- --8<-- [end:tested] -->
+
+In this lab we install Debian GNU/Linux into a VirtualBox virtual machine on a Windows host using the automated (unattended) installer. YES!!
 
 This is a fast, easy, and free way to get a Linux virtual machine running so that you can learn and test Linux properly in a complete environment.
 
-📺 Watch the video: [TBD](TBD)
+📺 Watch the video: [Installing Debian 13 into VirtualBox](https://youtu.be/wafQDI5nLdg)
 
-🌐 Website: [https://prowse.tech](https://prowse.tech/)
+🌐 Website: https://davescli.com/Debian/installing-debian-into-virtualbox/#lab
 
-> Note: In the video I am using Windows 11 with an x64-based processor, VirtualBox 7.2.22, and `debian-13.8.0-amd64-netinst.iso`. Versions will be newer when you read this. Use the current ones.
+> **Note:** In the video I use an x64-based processor and the amd64 netinst ISO version of Debian. Versions will be newer when you read this. Use the current ones.
+
+> **Note:** Want to install in the terminal via script instead of in the GUI? The `debian-vbox-desktop` and `debian-vbox-server` scripts in this folder (`.ps1` for Windows PowerShell, `.sh` for macOS) build the VM hands-free with VirtualBox's unattended install, in about 5 to 15 minutes. For more information about the scripts, see [Appendix E](#appendix-e-install-debian-with-the-scripts-terminal). *Awesome fun!*
 
 ---
 
-🎓 Check out my Video course: [Course title](https://example.com)
+🎓 [Check out my video courses!!](https://oreillymedia.pxf.io/oreilly-search-labs)
 
 ---
 
@@ -25,7 +31,7 @@ This is a fast, easy, and free way to get a Linux virtual machine running so tha
 - Administrator access to Windows
 - An Internet connection (the netinst ISO downloads packages during the install)
 
-> Note: You can install VirtualBox to macOS, Linux, and Solaris as well!
+> **Note:** You can install VirtualBox to macOS, Linux, and Solaris as well!
 
 ---
 
@@ -43,7 +49,7 @@ Get-FileHash .\VirtualBox-*-Win.exe -Algorithm SHA256
 
 Expected: the hash matches the one listed for that file in `SHA256SUMS`.
 
-Run the installer as an administrator and accept the defaults. The installer adds an Oracle VirtualBox group to the Start menu.
+Run the installer as an administrator and accept the defaults. The installer adds a VirtualBox group to the Start menu.
 
 > Note: The VirtualBox Extension Pack is not needed for this lab and is not installed.
 
@@ -117,7 +123,7 @@ Expected: the hash matches the entry for your ISO in `SHA512SUMS`.
 
 ## Step 3 — Create the Virtual Machine
 
-Open **Oracle VirtualBox**. In VirtualBox Manager, click **Home**, then click **New**.
+Open **VirtualBox**. In VirtualBox Manager, click **Home**, then click **New**.
 
 **Name and Operating System**
 
@@ -200,6 +206,8 @@ sudo whoami
 
 Expected: `root`.
 
+> Note: A typical `whoami` command noramlly returns your username (for example, dave) but when you run it with `sudo` the system sees you as the root user - the administrator of Linux. 
+
 ---
 > **Sidebar — Save and restore the machine state**
 >
@@ -273,6 +281,13 @@ sudo systemctl poweroff
 > Note: Or `sudo poweroff`. There are many ways to shutdown Debian!
 
 ## 🏁 THAT'S THE END OF THE LAB! GREAT WORK!
+
+---
+
+## Thanks
+
+A big thank you to the Debian Project and its volunteers, and to the VirtualBox team, for making great free and open-source tools that let all of us learn Linux. 🙏
+
 
 ---
 
@@ -383,14 +398,138 @@ Remove-Item ~\Downloads\VirtualBox-*-Win.exe
 
 ---
 
-## Appendix D — Windows 11 and Hyper-V
+## Appendix E: Install Debian with the Scripts (Terminal)
 
-If Hyper-V, Virtual Machine Platform, or Windows Hypervisor Platform are enabled on the host, VirtualBox may run VMs in a slower mode. A green turtle icon in the lower-right corner of a running VM window indicates this.
+The scripts in this lab's folder do the whole install for you: download the latest Debian netinst ISO (and verify its checksum), create the VM, and run the unattended install. You just type a password and wait.
 
-> ⚠️ **WARNING** ⚠️ WSL2 and some Windows security features depend on these components. Only disable them if you are certain you do not need them.
+| Script | Host | What you get |
+|---|---|---|
+| `debian-vbox-desktop.ps1` | Windows | Debian with the GNOME desktop, in a VM window |
+| `debian-vbox-server.ps1` | Windows | Debian server (no desktop), reachable over SSH |
+| `debian-vbox-desktop.sh` | macOS | Debian with the GNOME desktop, in a VM window |
+| `debian-vbox-server.sh` | macOS | Debian server (no desktop), reachable over SSH |
 
-To disable these features:
+Defaults: user `labuser`, desktop = 2 GB RAM / 25 GB disk, server = 1 GB RAM / 20 GB disk (disks only use the space they need). Windows uses 1 CPU, macOS uses 2.
 
-1. Press **Win + R**, type `optionalfeatures`, press **Enter**.
-2. Clear **Hyper-V**, **Virtual Machine Platform**, and **Windows Hypervisor Platform**.
-3. Click **OK** and restart Windows.
+> **Note:** If VirtualBox isn't installed yet, the scripts offer to install it for you (with `winget` on Windows, Homebrew on macOS).
+
+### Windows (PowerShell)
+
+1. Download the script you want from this lab's folder into your **Downloads** folder.
+
+2. Open **PowerShell** as a regular user (not as Administrator), and go to Downloads:
+
+    ```powershell
+    cd $HOME\Downloads
+    ```
+
+3. Run the script.
+
+    Desktop:
+
+    ```powershell
+    .\debian-vbox-desktop.ps1
+    ```
+
+    Server:
+
+    ```powershell
+    .\debian-vbox-server.ps1
+    ```
+
+    > **Note:** If you get "running scripts is disabled on this system" or "is not digitally signed", Windows' execution policy is blocking it. Run it this way instead (this one run only, no system change): `powershell -ExecutionPolicy Bypass -File .\debian-vbox-desktop.ps1`
+
+4. Type a password for `labuser` (twice). It's also used for `root`.
+
+5. Wait. The script shows dots while it works, then the total time, for example: `Install finished in 9m 41s.`
+
+6. Server only: log in from PowerShell:
+
+    ```powershell
+    ssh -p 2222 labuser@127.0.0.1
+    ```
+
+**Options** (add to the end of the command):
+
+```powershell
+.\debian-vbox-desktop.ps1 -VmName my-debian -User dave -Cpus 2 -RamMB 4096
+```
+
+Other options: `-DiskMB`, `-TimeZone`, `-Iso C:\path\to\your.iso` (use an ISO you already have), `-SshPort` (server). See them all with:
+
+```powershell
+Get-Help .\debian-vbox-server.ps1 -Detailed
+```
+
+### macOS (Terminal)
+
+Works on Apple Silicon and Intel Macs.
+
+1. Download the script you want from this lab's folder into your **Downloads** folder.
+
+2. Open **Terminal**, go to Downloads, and make the scripts executable:
+
+    ```bash
+    cd ~/Downloads
+    chmod +x debian-vbox-*.sh
+    ```
+
+3. Run the script.
+
+    Desktop:
+
+    ```bash
+    ./debian-vbox-desktop.sh
+    ```
+
+    Server:
+
+    ```bash
+    ./debian-vbox-server.sh
+    ```
+
+4. Type a password for `labuser` (twice). It's also used for `root`.
+
+5. Wait for `Install finished in ...`.
+
+6. Server only: log in:
+
+    ```bash
+    ssh -p 2222 labuser@127.0.0.1
+    ```
+
+**Options** (set before the command):
+
+```bash
+VM_NAME=my-debian VM_USER=dave VM_RAM=4096 ./debian-vbox-desktop.sh
+```
+
+Other options: `VM_CPUS`, `VM_DISK`, `VM_TZ`, `SSH_PORT` (server). To use an ISO you already have, add its path: `./debian-vbox-server.sh ~/Downloads/debian.iso`
+
+### Managing the server VM
+
+```bash
+VBoxManage startvm debian-server --type headless     # start it (no window)
+VBoxManage controlvm debian-server acpipowerbutton   # shut it down
+VBoxManage startvm debian-server --type separate     # watch its screen
+```
+
+### Troubleshooting
+
+- **"A VM named ... already exists"**: pick another name, or delete the old VM:
+
+    ```bash
+    VBoxManage unregistervm debian-desktop --delete
+    ```
+
+- **Very slow, or a green turtle icon in the VM window (Windows)**: Windows' own hypervisor is on (WSL2, Hyper-V, or Memory Integrity). VirtualBox still works, just slower. The script tells you which one it found. Stick with 1 CPU.
+
+- **SSH says "REMOTE HOST IDENTIFICATION HAS CHANGED"** after rebuilding the server: clear the old key, then connect again:
+
+    ```bash
+    ssh-keygen -R "[127.0.0.1]:2222"
+    ```
+
+- **Port 2222 is already in use**: run the server script with `-SshPort 2223` (Windows) or `SSH_PORT=2223` (macOS), then `ssh -p 2223 labuser@127.0.0.1`.
+
+- **Guest Additions** are not installed by the scripts (they don't install properly during the automated install). See Appendix A.
