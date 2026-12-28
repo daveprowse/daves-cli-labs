@@ -261,7 +261,9 @@ Create and read a test file:
    cat test.txt
    ```
 
-Expected: `This is a test!!!`
+Expected: `This is a test!!!` 
+
+> **Note:** A single `>` will overwrite the file. To *append* the file use a double `>>`. 
 
 ---
 > *Fun Commands* — Install `cowsay` and `fortune` and use them together to have Tux say something random:
