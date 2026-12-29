@@ -4,7 +4,7 @@
 
 📺 **Watch the video:** https://youtu.be/7KEaC9c18fY
 
-🌐 **Website:** https://prowse.tech
+🌐 **Website:** https://davescli.com
 
 ---
 

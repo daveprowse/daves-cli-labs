@@ -2,7 +2,7 @@
 
 Author: Dave Prowse  
 
-[Prowse Tech](https://prowse.tech)
+[Dave's CLI](https://davescli.com)
 
 For this lab I am working on my main system (Core i7, Asus Motherboard) with Debian 12 installed.
 
@@ -10,7 +10,7 @@ Click [**here**](https://www.youtube.com/watch?v=GgAQw08zJzs) for the companion 
 
 ---
 > **NOTE**  
-For an in-depth explanation of KVM in Linux, see [this link](https://prowse.tech/kvm/).
+For an in-depth explanation of KVM in Linux, see [this link](https://davescli.com/KVM/kvm/).
 
 ---
 

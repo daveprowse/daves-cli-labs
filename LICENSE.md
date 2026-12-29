@@ -1,6 +1,6 @@
 # ⚖️ License & Copyright Terms
 
-This document outlines the usage permissions and legal restrictions for the materials found within the Dave's Linux Labs repository.
+This document outlines the usage permissions and legal restrictions for the materials found within the Dave's CLI Labs repository.
 
 ## 1. Proprietary Educational Material (Text & Guides)
 

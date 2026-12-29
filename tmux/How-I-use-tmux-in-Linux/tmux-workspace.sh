@@ -1,6 +1,6 @@
 #!/bin/bash
 # Copyright (c) 2026 Dave Prowse | MIT License
-# Companion script for Prowse Tech (Dave's Linux Labs)
+# Companion script for Dave's CLI Labs
 
 # tmux-workspace.sh
 # Launches a pre-configured Tmux workspace

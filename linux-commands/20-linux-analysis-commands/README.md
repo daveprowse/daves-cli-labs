@@ -6,7 +6,7 @@ Here are 20+ of them.
 
 📺 **Watch the video:** https://www.youtube.com/watch?v=1KEkceIvgh8
 
-🌐 **Website:** https://prowse.tech
+🌐 **Website:** https://davescli.com
 
 ---
 
@@ -179,10 +179,10 @@ Mathematically? Zero. In Bash? **One.**
 
 ---
 
-## About Dave's Linux Labs
+## About Dave's CLI Labs
 
 Created by **Dave Prowse** — author, trainer, and maintainer of [Draw on Gnome](https://github.com/daveprowse/Draw-On-Gnome).
 
-- 🌐 Website: https://prowse.tech
-- 🎥 YouTube: https://youtube.com/@prowsetech
+- 🌐 Website: https://davescli.com
+- 🎥 YouTube: https://youtube.com/@davescli
 - 💬 Discord: https://discord.com/invite/mggw8VGzUp

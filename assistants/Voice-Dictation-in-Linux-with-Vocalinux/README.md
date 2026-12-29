@@ -4,7 +4,7 @@ Local, private, push-to-talk dictation using Vocalinux and whisper.cpp — no cl
 
 📺 Watch the video: [https://youtu.be/sJ1HS-XsbBY](https://youtu.be/sJ1HS-XsbBY) 
 
-🌐 Website: [https://prowse.tech](https://prowse.tech/)
+🌐 Website: [DavesCLI.com](https://davescli.com/)
 
 ---
 
