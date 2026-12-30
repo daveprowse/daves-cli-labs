@@ -2,7 +2,9 @@
 
 **Development Version: v1.0-dev-2026-01-14**
 
-> **Important!!** &mdash; Beware! This is a 100% AI-built tool. I did this to see how AI tools progress over time. The first iteration (v1.0) was built by Claude Sonnet 5. In 2027 I will revisit this tool and have Claude and local models check the tool for functionality, code cleanliness, and security and compare the results. 
+> **Important!!** &mdash; Beware! This is a 100% AI-built tool. I did this to see how AI tools progress over time. The first iteration (v1.0) was built by Claude Sonnet 5 in Jan, 2026. 
+> 
+> In 2027 I will revisit this tool and have Claude and local models check the tool for functionality, code cleanliness, and security and compare the results. 
 > 
 > It begins here:
 
