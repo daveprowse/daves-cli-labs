@@ -1,0 +1,4 @@
+# Show these in the Languages bar on GitHub (hidden by default)
+*.md    linguist-detectable -linguist-documentation
+*.yml   linguist-detectable
+*.yaml  linguist-detectable
